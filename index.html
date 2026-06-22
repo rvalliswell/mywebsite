@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poonam Sanon | Technical Support Assistant</title>
+  <meta name="description" content="Poonam Sanon — Technical Support Assistant with 5 years of experience in IT troubleshooting, end-user support, and technical problem resolution.">
+  <meta name="keywords" content="Poonam Sanon, Technical Support Assistant, IT Support, Help Desk, Troubleshooting, Portfolio">
+  <meta name="author" content="Poonam Sanon">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Poonam Sanon | Technical Support Assistant">
+  <meta property="og:description" content="Experienced IT Support Professional specializing in troubleshooting, end-user support, and technical problem resolution.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" href="data:,">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="light">
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__mark">
+      <span>P</span><span>S</span>
+    </div>
+    <div class="preloader__bar"><div class="preloader__bar-fill"></div></div>
+    <p class="preloader__text">BOOTING PORTFOLIO<span class="dots">...</span></p>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner" aria-label="Primary navigation">
+      <a href="#home" class="navbar__logo">
+        <span class="navbar__logo-mark">PS</span>
+        <span class="navbar__logo-text">Poonam<strong>Sanon</strong></span>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#awards" class="nav-link">Awards</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="navbar__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+
+        <div class="hero__content reveal">
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            STATUS: AVAILABLE FOR OPPORTUNITIES
+          </span>
+
+          <h1 class="hero__name">Poonam Sanon</h1>
+
+          <p class="hero__role">
+            <span class="prompt-symbol" aria-hidden="true">&gt;_</span>
+            <span id="typedRole" class="typed-role"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__tagline">
+            Experienced IT Support Professional specializing in troubleshooting, end-user
+            support, and technical problem resolution.
+          </p>
+
+          <div class="hero__cta">
+            <a href="resume.pdf" class="btn btn--primary" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="profile-frame">
+            <div class="profile-frame__ring" aria-hidden="true"></div>
+            <div class="profile-frame__photo">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+            </div>
+            <span class="profile-frame__badge">PS</span>
+          </div>
+
+          <div class="console glass">
+            <div class="console__bar">
+              <span class="console__dot console__dot--r"></span>
+              <span class="console__dot console__dot--y"></span>
+              <span class="console__dot console__dot--g"></span>
+              <span class="console__title">support_session.log</span>
+            </div>
+            <div class="console__body" id="consoleBody" aria-hidden="true"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Stats strip -->
+      <div class="stats reveal">
+        <div class="stats__inner">
+          <div class="stat-card glass">
+            <span class="stat-card__value" data-count="5" data-suffix="+">0</span>
+            <span class="stat-card__label">Years Experience</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-card__value" data-count="1000" data-suffix="+">0</span>
+            <span class="stat-card__label">Issues Resolved</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-card__value" data-count="100" data-suffix="%">0</span>
+            <span class="stat-card__label">Client Commitment</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section section-about" id="about">
+      <div class="section__inner">
+        <div class="about__visual reveal">
+          <div class="about__card glass">
+            <i class="fa-solid fa-headset about__icon" aria-hidden="true"></i>
+            <p class="about__card-title">5 Years</p>
+            <p class="about__card-sub">Frontline Technical Support</p>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">About Me</span>
+          <h2 class="section__title">Solving technical problems, one ticket at a time</h2>
+          <p class="section__text">
+            Detail-oriented IT professional with 5 years of experience as a Technical Support
+            Assistant at CMC Ltd., resolving system and software issues for end users. Holds a
+            Master&#x2019;s degree in Computer Science with a strong foundation in troubleshooting,
+            technical problem-solving, and customer support. Recognized by employer for consistent
+            dedication and quality of work.
+          </p>
+          <ul class="about__points">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Master&#x2019;s degree in Computer Science</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> 5 years of hands-on technical support experience</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Formally recognized for dedication and performance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section section-experience" id="experience">
+      <div class="section__inner section__inner--narrow">
+        <div class="section__head reveal">
+          <span class="eyebrow">Career</span>
+          <h2 class="section__title">Professional Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <div class="timeline__node">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            </div>
+            <div class="timeline__card glass">
+              <div class="timeline__card-head">
+                <div>
+                  <h3 class="timeline__role">Technical Support Assistant</h3>
+                  <p class="timeline__company">CMC Ltd.</p>
+                </div>
+                <span class="timeline__duration">5 Years</span>
+              </div>
+              <ul class="timeline__list">
+                <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Provided prompt and effective technical support to users facing challenges with systems and software.</li>
+                <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Diagnosed and resolved hardware, software, and system-related issues to minimize downtime.</li>
+                <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Guided users through step-by-step solutions for technical problems.</li>
+                <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Maintained a strong record of dedication and reliability.</li>
+                <li><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Received formal appreciation from employer for excellent performance.</li>
+              </ul>
+              <span class="timeline__tag"><i class="fa-solid fa-award" aria-hidden="true"></i> Employer-recognized performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section-skills" id="skills">
+      <div class="section__inner">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2 class="section__title">Skills &amp; Diagnostics</h2>
+          <p class="section__subtext">Core competencies, measured the way a support engineer measures everything &#x2014; by outcome.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill cards generated with consistent markup; percentages reflect proficiency -->
+          <div class="skill-card glass reveal" data-percent="95">
+            <div class="skill-card__head"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span>Technical Troubleshooting</span><b>95%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="92">
+            <div class="skill-card__head"><i class="fa-solid fa-server" aria-hidden="true"></i><span>Systems Support</span><b>92%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="90">
+            <div class="skill-card__head"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i><span>Software Support</span><b>90%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="96">
+            <div class="skill-card__head"><i class="fa-solid fa-headset" aria-hidden="true"></i><span>Help Desk Support</span><b>96%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="94">
+            <div class="skill-card__head"><i class="fa-solid fa-user-gear" aria-hidden="true"></i><span>End User Assistance</span><b>94%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="93">
+            <div class="skill-card__head"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span>Problem Diagnosis</span><b>93%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="95">
+            <div class="skill-card__head"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Issue Resolution</span><b>95%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="97">
+            <div class="skill-card__head"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Customer Service</span><b>97%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="94">
+            <div class="skill-card__head"><i class="fa-solid fa-message" aria-hidden="true"></i><span>Communication Skills</span><b>94%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="88">
+            <div class="skill-card__head"><i class="fa-solid fa-gears" aria-hidden="true"></i><span>System Maintenance</span><b>88%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+          <div class="skill-card glass reveal" data-percent="85">
+            <div class="skill-card__head"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>Support Documentation</span><b>85%</b></div>
+            <div class="skill-bar"><div class="skill-bar__fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section section-education" id="education">
+      <div class="section__inner section__inner--narrow">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Background</span>
+          <h2 class="section__title">Education</h2>
+        </div>
+
+        <div class="education-card glass reveal">
+          <div class="education-card__icon">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          </div>
+          <div class="education-card__body">
+            <h3>Master of Science (M.Sc.) in Computer Science</h3>
+            <p class="education-card__school">[University Name]</p>
+            <p class="education-card__desc">
+              Graduate study covering core computer science theory and applied systems
+              knowledge, forming the technical foundation behind troubleshooting and
+              problem-solving in production support environments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AWARDS ===================== -->
+    <section class="section section-awards" id="awards">
+      <div class="section__inner section__inner--narrow">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Recognition</span>
+          <h2 class="section__title">Awards &amp; Recognition</h2>
+        </div>
+
+        <div class="award-card glass reveal">
+          <div class="award-card__icon">
+            <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+          </div>
+          <h3 class="award-card__title">Formal Appreciation Award</h3>
+          <p class="award-card__org">CMC Ltd.</p>
+          <p class="award-card__desc">
+            Recognized by employer for dedicated work, reliability, and consistent performance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section-contact" id="contact">
+      <div class="section__inner">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section__title">Let&#x2019;s Connect</h2>
+          <p class="section__subtext">Open to technical support and IT helpdesk opportunities. Reach out any time.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="mailto:poonam.sanon@email.com" class="contact-info__item glass">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div>
+                <span class="contact-info__label">Email</span>
+                <span class="contact-info__value">poonam.sanon@email.com</span>
+              </div>
+            </a>
+            <a href="tel:+910000000000" class="contact-info__item glass">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <div>
+                <span class="contact-info__label">Phone</span>
+                <span class="contact-info__value">+91 00000 00000</span>
+              </div>
+            </a>
+            <div class="contact-info__item glass">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div>
+                <span class="contact-info__label">Location</span>
+                <span class="contact-info__value">City, State, India</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="#" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+              <a href="#" aria-label="GitHub profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+              <a href="#" aria-label="X (Twitter) profile"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-row">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+            </div>
+            <div class="form-row">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">Poonam Sanon</span>
+        <span class="footer__title">Technical Support Assistant</span>
+      </div>
+
+      <div class="footer__socials">
+        <a href="#" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="#" aria-label="GitHub profile"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="#" aria-label="X (Twitter) profile"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="mailto:poonam.sanon@email.com" aria-label="Send an email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      </div>
+
+      <p class="footer__copy">&copy; <span id="year"></span> Poonam Sanon. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
